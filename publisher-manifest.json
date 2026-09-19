@@ -1,0 +1,115 @@
+{
+  "version": 2,
+  "template_version": "ba56c49d796df3fbd899",
+  "page_size": 20,
+  "site_id": "c91278c2b00d0df9411e2617",
+  "owner": "yeqbrungek",
+  "repo": "page-421271c48d3fcd0e6e919cb6",
+  "title": "厘米云(CmCloud)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "421271c48d3fcd0e6e919cb6",
+      "a": "厘米云(CmCloud)",
+      "b": "clash verge机场推荐",
+      "entity": "厘米云(CmCloud)",
+      "brand": "厘米云(CmCloud)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "756e59661b036a0bf08f5d46455b64c0ac294930ff0a76867f36d3034e054c54",
+      "content": {
+        "primary_entity": "厘米云(CmCloud)",
+        "keyword1": "厘米云(CmCloud)",
+        "keyword2": "clash verge机场推荐",
+        "content": {
+          "AI_CLIENTS_INTRO": "Windows、macOS、Android、iOS 等系统可在对应客户端中导入订阅使用。",
+          "AI_CLIENTS_TITLE": "按设备选客户端",
+          "AI_CLOSING_TEXT": "选好套餐后对照设备导入订阅，就能开始稳定加速。",
+          "AI_CLOSING_TITLE": "选对套餐，轻松连接",
+          "AI_DESCRIPTION": "，厘米云提供从基础版到团队版的多档套餐，支持多设备同时在线与流媒体解锁，适合个人日常使用、游戏加速以及小型团队协作。用户可依据设备数量、月流量与线路需求灵活选择，按年付费更划算。",
+          "AI_FEATURES_INTRO": "围绕套餐档位、设备数量与订阅周期展开，帮助快速匹配使用需求。",
+          "AI_FEATURES_TITLE": "套餐与设备匹配",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB 流量，支持 3 台设备同时在线，适合轻度浏览与基础流媒体。",
+          "AI_FEATURE_TEXT_2": "旗舰版每月 300GB 流量，支持 5 台设备，含 IPLC 专线与全节点流媒体解锁。",
+          "AI_FEATURE_TEXT_3": "团队版每月 1000GB 流量，支持 20 台设备，提供 VIP 高带宽节点与定制路由。",
+          "AI_FEATURE_TITLE_1": "入门轻量选择",
+          "AI_FEATURE_TITLE_2": "进阶游戏加速",
+          "AI_FEATURE_TITLE_3": "团队多设备共享",
+          "AI_GUIDE_INTRO": "从套餐选择到客户端配置，按步骤完成即可连接使用。",
+          "AI_GUIDE_TITLE": "三步开始使用",
+          "AI_HERO_INTRO": "厘米云提供多档海外加速套餐，覆盖日常浏览、流媒体与游戏加速场景。根据设备数量与月流量选择合适档位，按年付费更划算。",
+          "AI_HERO_SUBTITLE": "多设备加速，套餐灵活选",
+          "AI_HIGHLIGHT_1": "三档套餐适配不同设备量",
+          "AI_HIGHLIGHT_2": "支持流媒体与游戏加速",
+          "AI_HIGHLIGHT_3": "按年付费节省更多",
+          "AI_PLANS_INTRO": "基础版适合 3 台设备轻度使用，旗舰版适合 5 台设备与游戏加速，团队版适合 20 台设备共享。",
+          "AI_PLANS_TITLE": "对比套餐选择",
+          "AI_STEP_TEXT_1": "根据设备数量和月流量需求，从基础版、旗舰版或团队版中选择合适套餐。",
+          "AI_STEP_TEXT_2": "查看所选套餐支持的设备数量与线路类型，确认是否满足使用场景。",
+          "AI_STEP_TEXT_3": "在对应客户端中导入订阅链接，按客户端文档完成配置后连接使用。",
+          "AI_STEP_TITLE_1": "选择服务套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置客户端订阅",
+          "AI_VISUAL_TITLE": "厘米云多设备加速",
+          "AI_FAQ_ANSWER_1": "基础版每月15元，含100GB流量；旗舰版每月35元，含300GB流量并支持IPLC专线；团队版每月85元，含1000GB流量，适合多人多设备使用。",
+          "AI_FAQ_ANSWER_2": "基础版支持3台设备，旗舰版支持5台设备，团队版支持20台设备。可根据日常在线的手机、电脑与平板数量选择对应档位。",
+          "AI_FAQ_ANSWER_3": "可按月付费，也可按年付费。基础版年付150元，旗舰版年付350元，团队版年付850元，年付周期相对更划算。",
+          "AI_FAQ_ANSWER_4": "订阅地址导入客户端后，客户端会按当前网络情况选择可用节点。如需更换节点，可在客户端节点列表手动切换。",
+          "AI_FAQ_ANSWER_5": "团队版提供VIP专属高带宽节点与企业定制路由，并配有专属客户经理，适合小型团队或需要统一网络配置的场景。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "套餐价格和流量分别是多少？",
+          "AI_FAQ_QUESTION_2": "一个账号可以同时几台设备在线？",
+          "AI_FAQ_QUESTION_3": "支持按月或按年付费吗？",
+          "AI_FAQ_QUESTION_4": "如何在客户端切换节点？",
+          "AI_FAQ_QUESTION_5": "团队版适合哪些使用场景？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "file_hashes": {
+    "index.html": "e30005b175a84e7e66ffc1befb2f3ed3981b2ad9a842c6e3c39b90c84fefbc14",
+    "sitemap.xml": "f4191a96a007b1d37f2cd966b661502fbfc55e4ac52966f90ae8a6dbc95cd1ad",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+  },
+  "revision": "da585d71924fd8fe77266b03186ac0cc5cb8842e2bd9654ab851e68a048ce6bb"
+}
